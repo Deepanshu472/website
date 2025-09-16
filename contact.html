@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Shop — Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand"><a href="index.html">MiniShop</a></h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <button id="dark-toggle" class="small-btn">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+    <form id="contact-form" class="contact-form" novalidate>
+      <label>Name <input id="c-name" name="name" required minlength="2" /></label>
+      <label>Email <input id="c-email" name="email" type="email" required /></label>
+      <label>Subject <input id="c-subject" name="subject" required /></label>
+      <label>Message <textarea id="c-message" name="message" rows="5" required></textarea></label>
+      <div><button type="submit" class="cta">Send Message</button></div>
+      <p id="contact-msg" class="muted"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© MiniShop — Demo project</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
